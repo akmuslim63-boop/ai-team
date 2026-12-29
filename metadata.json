@@ -1,0 +1,6 @@
+{
+  "name": "StudioSync AI",
+  "description": "Multi-agent AI workspace for planning, scripting, 2D animating, voicing, reviewing, and packaging YouTube videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
